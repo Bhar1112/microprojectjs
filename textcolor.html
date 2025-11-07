@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="im">this is the light</h1>
+    <button type="button" onclick="on()">turn on color</button>
+    <button type="button" onclick="off()">turn off color</button>
+    <script>
+        function on(){
+        const text = document.getElementById("im");
+        text.style.color="red";}
+        function off(){
+        const text = document.getElementById("im");
+        text.style.color="black";}
+    </script>
+</body>
+</html>
