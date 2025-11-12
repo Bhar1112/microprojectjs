@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<html>
+<head>
+  <title>Create Elements Example</title>
+</head>
+<body>
+  <script>
+    let count=0;
+    // Create an <h1> element
+    const elem = document.createElement("h1");
+    elem.innerText = count;
+
+    // Create Increment button
+    const btn = document.createElement("button");
+    btn.innerText = "Increment";
+    btn.onclick=()=>{
+      count++;
+      elem.innerText=count;
+    };
+
+    // Create Decrement button
+    const btn1 = document.createElement("button");
+    btn1.innerText = "Decrement";
+    btn1.onclick=()=>{
+      count--;
+      elem.innerText=count;
+    };
+    const reset=document.createElement("button");
+    reset.innerText="Reset";
+    reset.onclick=()=>{
+      count=0;
+      elem.innerText=count;
+    };
+
+    // Append all elements to body
+    document.body.appendChild(elem);
+    document.body.appendChild(btn);
+    document.body.appendChild(btn1);
+    document.body.appendChild(reset);
+  </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Character Counter</title>
+</head>
+<body>
+  <label>Enter the text:</label>
+  <input id="tex" oninput="count()" type="text">
+  <p><span>Count is: </span><span id="count">0</span></p>
+  <button onclick="btn()">Submit</button>
+
+  <script>
+    function count() {
+      const text = document.getElementById("tex").value;
+      const countDisplay = document.getElementById("count");
+      countDisplay.innerText = text.length; // show live character count
+    }
+
+    function btn() {
+      const input = document.getElementById("tex");
+      const len = input.value.length;
+
+      if (len === 0) {
+        input.style.borderColor = "red";   // input is empty
+      } else {
+        input.style.borderColor = "green"; // input has text
+      }
+    }
+  </script>
+</body>
+</html>

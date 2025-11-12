@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <label>Username</label>
+<input oninput="checkInput()" id="num" type="number">
+<button id="btn" disabled>Submit</button>
+
+<script>
+  function checkInput() {
+    const input = document.getElementById("num").value;
+    const btn = document.getElementById("btn");
+
+    if (input === "") {
+      btn.disabled = true;
+    } else {
+      btn.disabled = false;
+    }
+  }
+</script>
+</body>
+</html>
